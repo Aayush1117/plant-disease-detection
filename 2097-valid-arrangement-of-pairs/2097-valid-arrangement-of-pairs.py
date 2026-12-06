@@ -1,19 +1,21 @@
+
+
+
+
 from collections import defaultdict
 from typing import List
 
-
 class Solution:
     def validArrangement(self, pairs: List[List[int]]) -> List[List[int]]:
-        graph = defaultdict(list)
-        degree = defaultdict(int)  # out - in
-
+        adj = defaultdict(list)
+        deg = defaultdict(int)  # out - in
         for u, v in pairs:
-            graph[u].append(v)
-            degree[u] += 1
-            degree[v] -= 1
+            adj[u].append(v)
+            deg[u] += 1
+            deg[v] -= 1
 
         start = pairs[0][0]
-        for node, d in degree.items():
+        for node, d in deg.items():
             if d == 1:
                 start = node
                 break
@@ -21,9 +23,9 @@ class Solution:
         stack = [start]
         path = []
         while stack:
-            node = stack[-1]
-            if graph[node]:
-                stack.append(graph[node].pop())
+            u = stack[-1]
+            if adj[u]:
+                stack.append(adj[u].pop())
             else:
                 path.append(stack.pop())
 
