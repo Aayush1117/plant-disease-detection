@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Aayush1117/plant-disease-detection/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aayush1117/plant-disease-detection/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Aayush1117/plant-disease-detection/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aayush1117/plant-disease-detection/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aayush1117/plant-disease-detection/tree/master/2097-valid-arrangement-of-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Aayush1117/plant-disease-detection/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/Aayush1117/plant-disease-detection/tree/master/2256-minimum-average-difference) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Aayush1117/plant-disease-detection/tree/master/0198-house-robber) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aayush1117/plant-disease-detection/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aayush1117/plant-disease-detection/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aayush1117/plant-disease-detection/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Aayush1117/plant-disease-detection/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Aayush1117/plant-disease-detection/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3693-climbing-stairs-ii](https://github.com/Aayush1117/plant-disease-detection/tree/master/3693-climbing-stairs-ii) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Aayush1117/plant-disease-detection/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Aayush1117/plant-disease-detection/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Counting
 |  |
 | ------- |
