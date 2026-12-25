@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Aayush1117/plant-disease-detection/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/Aayush1117/plant-disease-detection/tree/master/0672-bulb-switcher-ii) |
 ## Tree
 |  |
 | ------- |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/Aayush1117/plant-disease-detection/tree/master/0112-path-sum) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Aayush1117/plant-disease-detection/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aayush1117/plant-disease-detection/tree/master/0672-bulb-switcher-ii) |
 | [0872-leaf-similar-trees](https://github.com/Aayush1117/plant-disease-detection/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Aayush1117/plant-disease-detection/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Aayush1117/plant-disease-detection/tree/master/1202-smallest-string-with-swaps) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Aayush1117/plant-disease-detection/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Aayush1117/plant-disease-detection/tree/master/0672-bulb-switcher-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/Aayush1117/plant-disease-detection/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Aayush1117/plant-disease-detection/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aayush1117/plant-disease-detection/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -258,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Aayush1117/plant-disease-detection/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Aayush1117/plant-disease-detection/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Aayush1117/plant-disease-detection/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aayush1117/plant-disease-detection/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aayush1117/plant-disease-detection/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
