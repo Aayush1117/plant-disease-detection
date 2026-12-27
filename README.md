@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Aayush1117/plant-disease-detection/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Aayush1117/plant-disease-detection/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aayush1117/plant-disease-detection/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Aayush1117/plant-disease-detection/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Aayush1117/plant-disease-detection/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aayush1117/plant-disease-detection/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Aayush1117/plant-disease-detection/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Aayush1117/plant-disease-detection/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Aayush1117/plant-disease-detection/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -269,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aayush1117/plant-disease-detection/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Aayush1117/plant-disease-detection/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Aayush1117/plant-disease-detection/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Aayush1117/plant-disease-detection/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
